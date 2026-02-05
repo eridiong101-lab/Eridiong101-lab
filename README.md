@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Eridiong Akpan 👋
+### 🛡️ SOC Analyst | Threat Detection | Incident Response | Log Analysis
 
-<!--
-**eridiong101-lab/Eridiong101-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
+- 🛡️ SOC Analyst with hands-on experience in threat detection, incident response, and security monitoring  
+- 🔍 Skilled in log analysis, SIEM operations, and identifying malicious activity  
+- 🧪 Actively building and testing security labs (Blue Team & Red Team)  
+- 🌱 Continuously learning through labs, certifications, and real-world simulations  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Skills & Tools
+**Security Domains**
+- SOC Operations (L1/L2)
+- Incident Detection & Response
+- Vulnerability Assessment & Penetration Testing
+- Active Directory & Identity Security
+- Network & Endpoint Security
+
+**Tools & Technologies**
+- Nmap, Nessus, Metasploit, Burp Suite  
+- Wazuh, Wireshark, pfSense  
+- Windows, Linux (Kali)  
+- Active Directory, Office 365  
+
+---
+
+### 🚀 What I'm Working On
+- 🧠 Improving SOC detection and response workflows  
+- 🔐 Practicing penetration testing on web, network, and AD environments  
+- 📊 Building home SOC labs with SIEM integration  
+- 📝 Writing clear security documentation and reports  
+
+---
+
+### 🔗 Connect With Me
+- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
+- 📄 [Resume](#) *(Add your CV file to this repo or link externally)*
+
+---
+
+### 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eridiong101-lab&show_icons=true&theme=radical)
+
+---
+
+### ⚡ Fun Fact
+I enjoy breaking systems in labs so they can be defended better in production
